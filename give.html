@@ -3,13 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- include:boot -->
   <title>Get involved | The Nobomi Foundation</title>
   <meta name="description" content="Give school shoes, sponsor a Bloom Pack, give for winter, partner as a brand, volunteer, or tell us about a child in need in Tsakane, Ekurhuleni.">
   <meta name="theme-color" content="#d4a95f">
   <meta property="og:title" content="Get involved | The Nobomi Foundation">
   <meta property="og:description" content="Start where you are, with what you have.">
-  <meta property="og:image" content="/images/shoes-1360.jpg">
+  <meta property="og:image" content="https://nobomi-foundation.vercel.app/og.jpg">
+  <meta property="og:url" content="https://nobomi-foundation.vercel.app/give.html">
+  <link rel="canonical" href="https://nobomi-foundation.vercel.app/give.html">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="module" src="/src/main.js"></script>
 </head>
 <body data-page="give">
@@ -65,9 +70,10 @@
           <h3>Partner as a brand</h3>
           <div>
             <p>Bathu gave shoes and library books. Primestars, Ster-Kinekor, MTN and Coca-Cola opened cinemas and classrooms to Tsakane learners. If your company has product, people, space or skills to give, we will find where it does the most good, and show you the result.</p>
+            <div class="with-logos" aria-label="Brands who have partnered with us"><span class="logo" role="img" aria-label="Bathu" style="--ar:0.5875;--h:76px;-webkit-mask-image:url(/images/logos/bathu.svg);mask-image:url(/images/logos/bathu.svg)"></span><span class="logo" role="img" aria-label="Primestars" style="--ar:8.281;--h:28px;-webkit-mask-image:url(/images/logos/primestars.svg);mask-image:url(/images/logos/primestars.svg)"></span><span class="logo" role="img" aria-label="Ster-Kinekor" style="--ar:3.5125;--h:42px;-webkit-mask-image:url(/images/logos/ster-kinekor.svg);mask-image:url(/images/logos/ster-kinekor.svg)"></span><span class="logo" role="img" aria-label="Nu Metro" style="--ar:4.669;--h:37px;-webkit-mask-image:url(/images/logos/nu-metro.svg);mask-image:url(/images/logos/nu-metro.svg)"></span><span class="logo" role="img" aria-label="MTN" style="--ar:2.0;--h:56px;-webkit-mask-image:url(/images/logos/mtn.svg);mask-image:url(/images/logos/mtn.svg)"></span><span class="logo" role="img" aria-label="Coca-Cola" style="--ar:3.1875;--h:44px;-webkit-mask-image:url(/images/logos/coca-cola.svg);mask-image:url(/images/logos/coca-cola.svg)"></span></div>
             <div class="actions">
               <a class="btn" href="#contact">Start a partnership</a>
-              <a class="link" href="work.html">See past partnerships</a>
+              <a class="link" href="/work.html">See past partnerships</a>
             </div>
           </div>
         </article>
@@ -96,11 +102,25 @@
     </div>
   </section>
 
+  <!-- A note from the founder -->
+  <section class="section on-shade" aria-label="A note from our founder">
+    <div class="wrap note">
+      <figure class="photo" data-reveal-photo>
+        <div class="photo__frame"><img src="/images/founder-portrait-480.webp" srcset="/images/founder-portrait-480.webp 480w, /images/founder-portrait-720.webp 720w" sizes="22rem" width="480" height="600" loading="lazy" decoding="async" alt="Hon. Dr Nobomi Tshongweni in a purple dress, smiling, arms folded."></div>
+        <figcaption><span class="credit">Photo: African Reporter</span></figcaption>
+      </figure>
+      <blockquote>
+        <p>“Being in a position to contribute to the lives of its young people, who are incredibly close to my heart, create access to opportunities and play a part in expanding their horizons is a privilege I will never ever take for granted.”</p>
+        <footer><cite>Hon. Dr Nobomi Tshongweni <span>Founder and director, on Tsakane, November 2026</span></cite></footer>
+      </blockquote>
+    </div>
+  </section>
+
   <!-- Money -->
   <section class="section on-green painted" id="give" aria-labelledby="money-title">
     <div class="wrap split">
       <div class="split__aside">
-        <h2 id="money-title">Give money</h2>
+        <h2 id="money-title" data-lines>Give money</h2>
       </div>
       <div class="split__main prose">
         <p class="lede">Money lets us buy exactly what is needed, in the right sizes, when it is needed.</p>
@@ -127,7 +147,7 @@
   <section class="section" id="contact" aria-labelledby="contact-title">
     <div class="wrap split">
       <div class="split__aside">
-        <h2 id="contact-title">Talk to us</h2>
+        <h2 id="contact-title" data-lines>Talk to us</h2>
         <ul class="contact-lines" style="margin-top:2rem">
           <li><a href="tel:+27714951834">071 495 1834</a></li>
           <li><a href="https://www.instagram.com/the_nobomi_foundation_/" rel="noopener">Instagram</a></li>
@@ -160,7 +180,7 @@
           <div class="actions">
             <button class="btn" type="submit">Send on WhatsApp</button>
           </div>
-          <p class="form__note">This opens WhatsApp with your message ready to send to 071 495 1834. We only use your details to reply to you. Read our <a href="privacy.html">privacy notice</a>.</p>
+          <p class="form__note">This opens WhatsApp with your message ready to send to 071 495 1834. We only use your details to reply to you. Read our <a href="/privacy.html">privacy notice</a>.</p>
         </form>
       </div>
     </div>

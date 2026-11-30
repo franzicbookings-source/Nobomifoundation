@@ -22,9 +22,26 @@ function htmlPartials() {
   };
 }
 
+// Preload the two text faces in built pages so headings do not jump when the fonts arrive.
+function preloadFonts() {
+  return {
+    name: 'preload-fonts',
+    apply: 'build',
+    transformIndexHtml: {
+      order: 'post',
+      handler(html, ctx) {
+        if (!ctx.bundle) return html;
+        const files = Object.keys(ctx.bundle).filter((f) => /(ojuju-latin-wght-normal|newsreader-latin-opsz-normal)-[\w-]+\.woff2$/.test(f));
+        const tags = files.map((f) => `<link rel="preload" href="/${f}" as="font" type="font/woff2" crossorigin>`).join('\n  ');
+        return html.replace('</title>', `</title>\n  ${tags}`);
+      },
+    },
+  };
+}
+
 export default defineConfig({
-  base: './',
-  plugins: [htmlPartials()],
+  base: '/',
+  plugins: [htmlPartials(), preloadFonts()],
   build: {
     rollupOptions: {
       input: {
@@ -33,6 +50,7 @@ export default defineConfig({
         work: resolve(root, 'work.html'),
         give: resolve(root, 'give.html'),
         privacy: resolve(root, 'privacy.html'),
+        notFound: resolve(root, '404.html'),
       },
     },
   },

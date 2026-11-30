@@ -3,13 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- include:boot -->
   <title>Our story | The Nobomi Foundation</title>
   <meta name="description" content="Nobomi means she who has life. The story of Hon. Dr Nobomi Tshongweni, born in Tsakane, and the foundation she started in 2022 to give that life back.">
   <meta name="theme-color" content="#e6ebe3">
   <meta property="og:title" content="Our story | The Nobomi Foundation">
   <meta property="og:description" content="Nobomi means she who has life. The story behind the foundation.">
-  <meta property="og:image" content="/images/shoes-1360.jpg">
+  <meta property="og:image" content="https://nobomi-foundation.vercel.app/og.jpg">
+  <meta property="og:url" content="https://nobomi-foundation.vercel.app/about.html">
+  <link rel="canonical" href="https://nobomi-foundation.vercel.app/about.html">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="module" src="/src/main.js"></script>
 </head>
 <body data-page="about">
@@ -17,12 +22,18 @@
 
 <main id="main">
 
-  <section class="page-hero" aria-labelledby="about-title">
-    <div class="wrap grid">
-      <h1 class="page-hero__title" id="about-title" data-grow-load>
+  <section class="page-hero page-hero--photo" aria-labelledby="about-title">
+    <div class="wrap page-hero__grid">
+      <div class="page-hero__copy">
+        <h1 class="page-hero__title" id="about-title" data-grow-load>
         <span class="w" style="--w:220">She</span> <span class="w" style="--w:380">who</span> <span class="w" style="--w:560">has</span> <span class="w" style="--w:760">life.</span>
       </h1>
-      <p class="page-hero__lede lede" data-load-after>That is what Nobomi means in isiXhosa. The foundation carries the name of its founder, and of the thing she has chosen to spend her life on: giving life back to the place that raised her.</p>
+        <p class="page-hero__lede lede" data-load-after>That is what Nobomi means in isiXhosa. The foundation carries the name of its founder, and of the thing she has chosen to spend her life on: giving life back to the place that raised her.</p>
+      </div>
+      <figure class="page-hero__photo photo" data-reveal-photo>
+        <div class="photo__frame"><img src="/images/founder-summit-640.webp" srcset="/images/founder-summit-640.webp 640w, /images/founder-summit-1000.webp 1000w" sizes="(min-width: 900px) 38vw, 90vw" width="640" height="610" fetchpriority="high" decoding="async" alt="Hon. Dr Nobomi Tshongweni smiling, in an emerald dress, at the Niger Delta Innovation Summit."></div>
+        <figcaption>At the Niger Delta Innovation Summit, Nigeria, May 2024. <span class="credit">Photo: Apples Bite</span></figcaption>
+      </figure>
     </div>
   </section>
 
@@ -30,7 +41,7 @@
   <section class="section" aria-labelledby="ruler-title" style="padding-top:0">
     <div class="wrap split">
       <div class="split__aside">
-        <h2 id="ruler-title">No longer than a ruler</h2>
+        <h2 id="ruler-title" data-lines>No longer than a ruler</h2>
       </div>
       <div class="split__main prose">
         <blockquote class="said">
@@ -47,7 +58,7 @@
   <section class="section on-shade" aria-labelledby="tsakane-title">
     <div class="wrap split">
       <div class="split__aside">
-        <h2 id="tsakane-title">Raised by a tribe</h2>
+        <h2 id="tsakane-title" data-lines>Raised by a tribe</h2>
       </div>
       <div class="split__main prose">
         <p>Dr Tshongweni was born and raised in Tsakane, a township in the City of Ekurhuleni on Gauteng’s East Rand. She grew up, she says, “raised by a tribe of strong-willed women and strong, resilient men” who showed her the strength that lies in holding each other up.</p>
@@ -65,14 +76,16 @@
   <section class="section" aria-labelledby="founder-title">
     <div class="wrap split">
       <div class="split__aside">
-        <figure class="portrait" data-reveal-wall>
-          <!-- Photo slot: replace with a portrait supplied by the foundation, e.g. <img src="/images/founder.jpg" alt="Hon. Dr Nobomi Tshongweni"> -->
-          <span class="portrait__initials" aria-hidden="true">NT</span>
-          <figcaption>Hon. Dr Nobomi Tshongweni, founder and director</figcaption>
+        <figure class="doorway" data-reveal-photo>
+          <div class="doorway__frame">
+            <div class="photo__frame"><img src="/images/founder-speaker-443.webp" width="443" height="542" loading="lazy" decoding="async" alt="Hon. Dr Nobomi Tshongweni in a red dress with a white collar, smiling, against a red background."></div>
+            <span class="doorway__mark" aria-hidden="true"><span class="chip">30 cm</span></span>
+          </div>
+          <figcaption>Hon. Dr Nobomi Tshongweni, founder and director. <span class="credit">Photo: Afri-Masterclass</span></figcaption>
         </figure>
       </div>
       <div class="split__main prose">
-        <h2 class="h2" id="founder-title" style="margin-bottom:1.5rem">The founder</h2>
+        <h2 class="h2" id="founder-title" style="margin-bottom:1.5rem" data-lines>The founder</h2>
         <p>Hon. Dr Nobomi Tshongweni is a philanthropist, youth advocate and speaker, and the founder and director of the Nobomi Foundation. She holds an honorary doctorate, conferred in 2024. She serves as South African Ambassador and Southern Africa Coordinator for Jet Age Nation Builders, and as Executive Secretary of the African Women Achievers Forum.</p>
         <p>She speaks at schools in Tsakane and at leadership forums across the continent, from the Niger Delta Innovation Summit to Afri-Masterclass in Sandton. Wherever she speaks, she comes back to the same point: young people from places like Tsakane need access, exposure and someone in their corner.</p>
         <blockquote class="said">
@@ -84,10 +97,38 @@
     </div>
   </section>
 
+  <!-- From Tsakane, outward -->
+  <section class="section on-shade" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="gallery-head">
+        <h2 class="h2" id="gallery-title" data-lines>From Tsakane, outward</h2>
+        <p class="lede quiet">The work starts at home and travels: food parcels in Extension 22, a garden in Rockville, and rooms across the continent where she speaks up for young people from places like Tsakane.</p>
+      </div>
+      <div class="gallery">
+        <figure class="photo" data-reveal-photo data-speed="-6">
+          <div class="photo__frame"><img src="/images/founder-parcels-600.webp" srcset="/images/founder-parcels-401.webp 401w, /images/founder-parcels-600.webp 600w" sizes="(min-width: 960px) 22vw, 45vw" width="600" height="898" loading="lazy" decoding="async" alt="Dr Tshongweni kneeling on the grass, packing food parcels."></div>
+          <figcaption>Packing food parcels in Tsakane, 2024. <span class="credit">Photo: African Reporter</span></figcaption>
+        </figure>
+        <figure class="photo" data-reveal-photo data-speed="-14">
+          <div class="photo__frame"><img src="/images/garden-joy-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="Elderly women singing and celebrating together under a gazebo."></div>
+          <figcaption>Members of the Rockville day-care centre at the garden project launch, July 2024. <span class="credit">Photo: African Reporter</span></figcaption>
+        </figure>
+        <figure class="photo" data-reveal-photo data-speed="-4">
+          <div class="photo__frame"><img src="/images/founder-gown-640.webp" srcset="/images/founder-gown-449.webp 449w, /images/founder-gown-640.webp 640w" sizes="(min-width: 960px) 22vw, 45vw" width="640" height="855" loading="lazy" decoding="async" alt="Dr Tshongweni in a full-length emerald gown on a red carpet, in front of a summit banner."></div>
+          <figcaption>Speaker and panellist, Niger Delta Innovation Summit, Warri, May 2024. <span class="credit">Photo: African Reporter</span></figcaption>
+        </figure>
+        <figure class="photo" data-reveal-photo data-speed="-12">
+          <div class="photo__frame"><img src="/images/founder-senate-600.webp" width="600" height="800" loading="lazy" decoding="async" alt="Dr Tshongweni standing beside the seal of the Senate of the Federal Republic of Nigeria."></div>
+          <figcaption>At the Senate of the Federal Republic of Nigeria, May 2024. <span class="credit">Photo: African Reporter</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <!-- Values -->
   <section class="section on-green painted" aria-labelledby="values-title">
     <div class="wrap">
-      <h2 class="h2" id="values-title" style="margin-bottom:clamp(2rem,4vw,3.5rem)">What we stand for</h2>
+      <h2 class="h2" id="values-title" data-lines style="margin-bottom:clamp(2rem,4vw,3.5rem)">What we stand for</h2>
       <div class="values">
         <div class="value">
           <h3>Ubuntu</h3>
@@ -121,7 +162,7 @@
   <section class="section" aria-labelledby="recognition-title">
     <div class="wrap split">
       <div class="split__aside">
-        <h2 id="recognition-title">Recognition</h2>
+        <h2 id="recognition-title" data-lines>Recognition</h2>
       </div>
       <div class="split__main">
         <ul class="ledger">
@@ -137,9 +178,10 @@
 
     <div class="wrap split" style="margin-top:clamp(4rem,8vw,7rem)">
       <div class="split__aside">
-        <h2 id="press-title">In the press</h2>
+        <h2 id="press-title" data-lines>In the press</h2>
       </div>
       <div class="split__main">
+        <div class="with-logos" style="margin:0 0 2rem"><span class="logo" role="img" aria-label="SABC" style="--ar:2.375;--h:50px;-webkit-mask-image:url(/images/logos/sabc.svg);mask-image:url(/images/logos/sabc.svg)"></span><span class="logo" role="img" aria-label="African Reporter" style="--ar:3.244;--h:44px;-webkit-mask-image:url(/images/logos/african-reporter.svg);mask-image:url(/images/logos/african-reporter.svg)"></span><span class="logo" role="img" aria-label="TimesLIVE" style="--ar:5.1875;--h:35px;-webkit-mask-image:url(/images/logos/timeslive.svg);mask-image:url(/images/logos/timeslive.svg)"></span></div>
         <ul class="ledger" aria-labelledby="press-title">
           <li><time datetime="2024-11-15">Nov 2024</time><div><strong><a href="https://www.citizen.co.za/african-reporter/news-headlines/2024/11/15/pageant-and-foundation-makes-a-differences-at-tholakele-centre-of-hope-2/" rel="noopener">Pageant and foundation make a difference at Tholakele Centre of Hope</a></strong><span>African Reporter</span></div></li>
           <li><time datetime="2024-08-16">Aug 2024</time><div><strong><a href="https://www.vanguardngr.com/2024/08/african-women-achievers-awards-summit-2024-celebrates-excellence-in-rwanda/" rel="noopener">African Women Achievers Awards &amp; Summit 2024 celebrates excellence in Rwanda</a></strong><span>Vanguard, Nigeria</span></div></li>
@@ -154,10 +196,10 @@
 
   <section class="section on-ochre painted" aria-labelledby="onward-title">
     <div class="wrap onward">
-      <h2 id="onward-title">See what the name has grown into.</h2>
+      <h2 id="onward-title" data-lines>See what the name has grown into.</h2>
       <div class="actions">
-        <a class="btn" href="work.html">See the work</a>
-        <a class="link" href="give.html">Get involved</a>
+        <a class="btn" href="/work.html">See the work</a>
+        <a class="link" href="/give.html">Get involved</a>
       </div>
     </div>
   </section>

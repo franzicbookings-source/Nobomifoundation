@@ -3,13 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- include:boot -->
   <title>The work | The Nobomi Foundation</title>
   <meta name="description" content="School shoes, Bloom Packs for girls, anti-GBV mentorship for boys, a winter clothing bank, cinema and enterprise days, youth mental health and home gardens in Tsakane, Ekurhuleni.">
   <meta name="theme-color" content="#e6ebe3">
   <meta property="og:title" content="The work | The Nobomi Foundation">
   <meta property="og:description" content="Seven campaigns in Tsakane, Ekurhuleni, since 2022.">
-  <meta property="og:image" content="/images/shoes-1360.jpg">
+  <meta property="og:image" content="https://nobomi-foundation.vercel.app/og.jpg">
+  <meta property="og:url" content="https://nobomi-foundation.vercel.app/work.html">
+  <link rel="canonical" href="https://nobomi-foundation.vercel.app/work.html">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="module" src="/src/main.js"></script>
 </head>
 <body data-page="work">
@@ -29,11 +34,9 @@
   <!-- Asambe Siyofunda -->
   <section class="programme" id="asambe-siyofunda" aria-labelledby="asambe-title">
     <div class="wrap programme__grid">
-      <figure class="programme__wall wall wall--photo" data-reveal-wall>
-        <picture>
-          <source type="image/webp" srcset="/images/shoes-800.webp 800w, /images/shoes-1360.webp 1360w" sizes="(min-width: 960px) 58vw, 100vw">
-          <img src="/images/shoes-1360.jpg" srcset="/images/shoes-800.jpg 800w, /images/shoes-1360.jpg 1360w" sizes="(min-width: 960px) 58vw, 100vw" width="1360" height="768" loading="lazy" alt="A new pair of black school shoes, laces tied, against a yellow wall.">
-        </picture>
+      <figure class="programme__wall photo" data-reveal-photo>
+        <div class="photo__frame"><img src="/images/shoes-handover-800.webp" srcset="/images/shoes-handover-800.webp 800w, /images/shoes-handover-1200.webp 1200w" sizes="(min-width: 960px) 56vw, 92vw" width="800" height="533" loading="lazy" decoding="async" alt="Learners at Shadrack Mbambo Primary School in school uniform, holding up blue shoe bags in front of their faces, beneath the school's hand-painted sign."></div>
+        <figcaption>Learners at Shadrack Mbambo Primary with their new shoes from Bathu. The bags stay up: no child’s face needs to be shown for this to count. <span class="credit">Photo: African Reporter</span></figcaption>
       </figure>
       <div class="programme__text">
         <h2 id="asambe-title">Asambe Siyofunda</h2>
@@ -45,8 +48,9 @@
           <div><dt>With</dt><dd>Bathu, who gave the first shoes and library books, and the teachers, heads of department and principals who tell us who needs a pair</dd></div>
           <div><dt>So far</dt><dd>53 learners identified and 40 pairs handed over in June 2022. In 2023, under 100 children received new school shoes, and the school library received new books.</dd></div>
         </dl>
+        <div class="with-logos" aria-label="Supported by"><span class="logo" role="img" aria-label="Bathu" style="--ar:0.5875;--h:76px;-webkit-mask-image:url(/images/logos/bathu.svg);mask-image:url(/images/logos/bathu.svg)"></span></div>
         <div class="actions">
-          <a class="btn" href="give.html#shoes">Give school shoes</a>
+          <a class="btn" href="/give.html#shoes">Give school shoes</a>
         </div>
       </div>
     </div>
@@ -74,7 +78,7 @@
           <div><dt>With</dt><dd>Individuals, families, schools, businesses and community organisations who sponsor packs or donate pads</dd></div>
         </dl>
         <div class="actions">
-          <a class="btn" href="give.html#bloom">Sponsor a Bloom Pack</a>
+          <a class="btn" href="/give.html#bloom">Sponsor a Bloom Pack</a>
         </div>
       </div>
     </div>
@@ -83,8 +87,9 @@
   <!-- What About The Boys -->
   <section class="programme" id="what-about-the-boys" aria-labelledby="boys-title">
     <div class="wrap programme__grid">
-      <figure class="programme__wall wall wall--chalkboard" data-reveal-wall aria-hidden="true">
-        <span class="wall__sign">Raising a nation of good men</span>
+      <figure class="programme__wall wall wall--white wall--logo" data-reveal-wall>
+        <span class="wall__logo"><img src="/images/logos/watb.webp" width="306" height="340" loading="lazy" decoding="async" alt="What About The Boys campaign logo"></span>
+        <span class="wall__small" aria-hidden="true">Raising a nation of good men</span>
       </figure>
       <div class="programme__text">
         <h2 id="boys-title">What About The Boys</h2>
@@ -99,6 +104,7 @@
           <div><dt>Who</dt><dd>Boys in Grades 10 to 12 at Tsakane Secondary School and Tholulwazi Secondary School</dd></div>
           <div><dt>With</dt><dd>Primestars, Ster-Kinekor, Nu Metro, the Gauteng Department of Education and the City of Ekurhuleni</dd></div>
         </dl>
+        <div class="with-logos" aria-label="Partners"><span class="logo" role="img" aria-label="Primestars" style="--ar:8.281;--h:28px;-webkit-mask-image:url(/images/logos/primestars.svg);mask-image:url(/images/logos/primestars.svg)"></span><span class="logo" role="img" aria-label="Ster-Kinekor" style="--ar:3.5125;--h:42px;-webkit-mask-image:url(/images/logos/ster-kinekor.svg);mask-image:url(/images/logos/ster-kinekor.svg)"></span><span class="logo" role="img" aria-label="Nu Metro" style="--ar:4.669;--h:37px;-webkit-mask-image:url(/images/logos/nu-metro.svg);mask-image:url(/images/logos/nu-metro.svg)"></span></div>
       </div>
     </div>
   </section>
@@ -120,7 +126,7 @@
           <div><dt>For</dt><dd>Families, children’s homes, elderly care centres and homes of care, with weekly updates to ward councillors and home managers</dd></div>
         </dl>
         <div class="actions">
-          <a class="btn" href="give.html#winter">Give for winter</a>
+          <a class="btn" href="/give.html#winter">Give for winter</a>
         </div>
       </div>
     </div>
@@ -145,8 +151,9 @@
           <div><dt>Schools</dt><dd>Learners from Tholulwazi Secondary and other Tsakane schools</dd></div>
           <div><dt>With</dt><dd>Primestars, Ster-Kinekor, MTN South Africa and Coca-Cola</dd></div>
         </dl>
+        <div class="with-logos" aria-label="Partners"><span class="logo" role="img" aria-label="Primestars" style="--ar:8.281;--h:28px;-webkit-mask-image:url(/images/logos/primestars.svg);mask-image:url(/images/logos/primestars.svg)"></span><span class="logo" role="img" aria-label="Ster-Kinekor" style="--ar:3.5125;--h:42px;-webkit-mask-image:url(/images/logos/ster-kinekor.svg);mask-image:url(/images/logos/ster-kinekor.svg)"></span><span class="logo" role="img" aria-label="MTN" style="--ar:2.0;--h:56px;-webkit-mask-image:url(/images/logos/mtn.svg);mask-image:url(/images/logos/mtn.svg)"></span><span class="logo" role="img" aria-label="Coca-Cola" style="--ar:3.1875;--h:44px;-webkit-mask-image:url(/images/logos/coca-cola.svg);mask-image:url(/images/logos/coca-cola.svg)"></span></div>
         <div class="actions">
-          <a class="btn" href="give.html#partner">Partner with us</a>
+          <a class="btn" href="/give.html#partner">Partner with us</a>
         </div>
       </div>
     </div>
@@ -177,9 +184,9 @@
   <!-- Garden -->
   <section class="programme" id="one-home-one-garden" aria-labelledby="garden-title">
     <div class="wrap programme__grid">
-      <figure class="programme__wall wall wall--ochre" data-reveal-wall aria-hidden="true">
-        <span class="wall__sign">One home, one garden</span>
-        <span class="wall__small">Rockville, Tsakane</span>
+      <figure class="programme__wall photo" data-reveal-photo>
+        <div class="photo__frame"><img src="/images/garden-dig-800.webp" srcset="/images/garden-dig-800.webp 800w, /images/garden-dig-1200.webp 1200w" sizes="(min-width: 960px) 56vw, 92vw" width="800" height="534" loading="lazy" decoding="async" alt="Two men digging and turning the soil of a new vegetable bed in Rockville, with houses on the horizon."></div>
+        <figcaption>Turning the soil at the Rockville garden launch, July 2024. <span class="credit">Photo: African Reporter</span></figcaption>
       </figure>
       <div class="programme__text">
         <h2 id="garden-title">One home, one garden</h2>
@@ -201,7 +208,11 @@
   <section class="section on-shade" aria-labelledby="also-title">
     <div class="wrap split">
       <div class="split__aside">
-        <h2 id="also-title">And along the way</h2>
+        <h2 id="also-title" data-lines>And along the way</h2>
+        <figure class="photo" data-reveal-photo style="margin-top:2.5rem;max-width:20rem">
+          <div class="photo__frame" style="aspect-ratio:2/3"><img src="/images/founder-parcels-401.webp" srcset="/images/founder-parcels-401.webp 401w, /images/founder-parcels-600.webp 600w" sizes="20rem" width="401" height="600" loading="lazy" decoding="async" alt="Dr Tshongweni kneeling on the grass, packing food parcels."></div>
+          <figcaption>Packing food parcels for Extension 22, 2024. <span class="credit">Photo: African Reporter</span></figcaption>
+        </figure>
       </div>
       <div class="split__main">
         <ul class="ledger">
@@ -217,10 +228,10 @@
 
   <section class="section on-ochre painted" aria-labelledby="onward-title">
     <div class="wrap onward">
-      <h2 id="onward-title">Every one of these began with someone saying yes.</h2>
+      <h2 id="onward-title" data-lines>Every one of these began with someone saying yes.</h2>
       <div class="actions">
-        <a class="btn" href="give.html">Get involved</a>
-        <a class="link" href="about.html">Read our story</a>
+        <a class="btn" href="/give.html">Get involved</a>
+        <a class="link" href="/about.html">Read our story</a>
       </div>
     </div>
   </section>

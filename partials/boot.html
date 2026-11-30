@@ -1,0 +1,12 @@
+<script>
+    /* Cover the page before first paint when the intro or a page transition is about to play.
+       The stylesheet fades this cover away on its own if the main script never arrives. */
+    (function () {
+      try {
+        var d = document.documentElement, s = window.sessionStorage;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        if (s.getItem('nb-veil') === '1') d.classList.add('is-veiled');
+        else if (d.hasAttribute('data-intro') && !s.getItem('nb-intro')) d.classList.add('is-intro');
+      } catch (e) {}
+    })();
+  </script>

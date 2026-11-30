@@ -1,16 +1,44 @@
 <!doctype html>
-<html lang="en-ZA">
+<html lang="en-ZA" data-intro>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- include:boot -->
   <title>The Nobomi Foundation | Tsakane, Ekurhuleni</title>
   <meta name="description" content="The Nobomi Foundation is a non-profit in Tsakane, Ekurhuleni, connecting children and families with the people, brands and institutions that can open doors for them. School shoes, period dignity, mentorship and more since 2022.">
   <meta name="theme-color" content="#d4a95f">
   <meta property="og:title" content="The Nobomi Foundation">
   <meta property="og:description" content="Asambe siyofunda: let’s go learn. A non-profit in Tsakane, Ekurhuleni, since 2022.">
-  <meta property="og:image" content="/images/shoes-1360.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nobomi-foundation.vercel.app/">
+  <meta property="og:image" content="https://nobomi-foundation.vercel.app/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_ZA">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://nobomi-foundation.vercel.app/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "The Nobomi Foundation",
+    "url": "https://nobomi-foundation.vercel.app/",
+    "foundingDate": "2022",
+    "description": "A non-profit organisation in Tsakane, Ekurhuleni, connecting children and families with the people, brands and institutions that can help them.",
+    "founder": {
+      "@type": "Person",
+      "name": "Nobomi Tshongweni",
+      "honorificPrefix": "Hon. Dr",
+      "sameAs": ["https://www.instagram.com/nobomitshongweni_/", "https://za.linkedin.com/in/dr-nobomi-tshongweni-06867a113"]
+    },
+    "address": { "@type": "PostalAddress", "addressLocality": "Tsakane, Brakpan", "addressRegion": "Gauteng", "addressCountry": "ZA" },
+    "telephone": "+27 71 495 1834",
+    "areaServed": "City of Ekurhuleni, Gauteng, South Africa",
+    "sameAs": ["https://www.instagram.com/the_nobomi_foundation_/", "https://www.facebook.com/TheNobomiFoundation/"]
+  }
+  </script>
   <script type="module" src="/src/main.js"></script>
 </head>
 <body data-page="home">
@@ -49,8 +77,8 @@
     <div class="grid">
       <p class="intro__lede">The Nobomi Foundation connects children and families in Tsakane, on Gauteng’s East Rand, with the people, brands and institutions that can open a door for them. Often it starts with a pair of school shoes.</p>
       <div class="intro__actions actions">
-        <a class="btn" href="give.html#shoes">Give a pair of school shoes</a>
-        <a class="link" href="work.html">See the work</a>
+        <a class="btn" href="/give.html#shoes">Give a pair of school shoes</a>
+        <a class="link" href="/work.html">See the work</a>
       </div>
     </div>
   </section>
@@ -60,7 +88,18 @@
     <div class="wrap">
       <h2 class="name__word" id="name-title" data-grow-word data-grow-to="760">Nobomi</h2>
       <div class="grid">
-        <p class="name__gloss">In isiXhosa, Nobomi means mother of life, or she who has life.</p>
+        <div class="name__left">
+          <p class="name__gloss">In isiXhosa, Nobomi means mother of life, or she who has life.</p>
+          <figure class="name__portrait doorway" data-reveal-photo>
+            <div class="doorway__frame">
+              <div class="photo__frame">
+                <img src="/images/founder-portrait-480.webp" srcset="/images/founder-portrait-480.webp 480w, /images/founder-portrait-720.webp 720w" sizes="(min-width: 860px) 28rem, 22rem" width="480" height="600" loading="lazy" decoding="async" alt="Hon. Dr Nobomi Tshongweni in a purple dress, smiling, arms folded.">
+              </div>
+              <span class="doorway__mark" aria-hidden="true"><span class="chip">30 cm</span></span>
+            </div>
+            <figcaption>Hon. Dr Nobomi Tshongweni, founder and director. <span class="credit">Photo: African Reporter</span></figcaption>
+          </figure>
+        </div>
         <div class="name__story prose">
           <p>Our founder, Hon. Dr Nobomi Tshongweni, was born at barely six months: no longer than a ruler, and just over a single kilogram. Doctors did not expect her to see the following day.</p>
 
@@ -73,9 +112,45 @@
           </figure>
 
           <p>She grew up in Tsakane, raised, as she puts it, “by a tribe of strong-willed women and strong, resilient men”, in a place where people held each other up. In 2022 she began giving that life back. That is the Nobomi Foundation.</p>
-          <p><a class="link" href="about.html">Read our story</a></p>
+          <p><a class="link" href="/about.html">Read our story</a></p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- What we can count -->
+  <section class="counts-section section on-green painted" aria-labelledby="counts-title">
+    <div class="wrap">
+      <div class="counts__head">
+        <h2 class="h2" id="counts-title" data-lines>What we can count</h2>
+        <p class="lede quiet">Most of what changes in a child can’t be counted. These numbers can, as the foundation reported them at the time.</p>
+      </div>
+      <ul class="counts">
+        <li class="count">
+          <span class="count__num" data-count="40" aria-hidden="true">40</span>
+          <span class="count__rule" aria-hidden="true"></span>
+          <p class="count__what"><span class="visually-hidden">40 </span>pairs of new school shoes at the first Asambe Siyofunda handover</p>
+          <p class="count__when">Shadrack Mbambo Primary, June 2022</p>
+        </li>
+        <li class="count">
+          <span class="count__num" data-count="53" aria-hidden="true">53</span>
+          <span class="count__rule" aria-hidden="true"></span>
+          <p class="count__what"><span class="visually-hidden">53 </span>learners at the same school identified as needing shoes</p>
+          <p class="count__when">Shadrack Mbambo Primary, June 2022</p>
+        </li>
+        <li class="count">
+          <span class="count__num" data-count="100" aria-hidden="true">100</span>
+          <span class="count__rule" aria-hidden="true"></span>
+          <p class="count__what"><span class="visually-hidden">100 </span>food parcels for families in Tsakane Extension 22</p>
+          <p class="count__when">With the Department of Social Development, April 2024</p>
+        </li>
+        <li class="count">
+          <span class="count__num" data-count="4" aria-hidden="true">4</span>
+          <span class="count__rule" aria-hidden="true"></span>
+          <p class="count__what"><span class="visually-hidden">4 </span>months that our first winter drive ran, for the Menzi Children’s Home</p>
+          <p class="count__when">Tsakane, 2022</p>
+        </li>
+      </ul>
     </div>
   </section>
 
@@ -83,13 +158,13 @@
   <section class="index section on-shade" aria-labelledby="work-title">
     <div class="wrap">
       <div class="index__head">
-        <h2 class="h2" id="work-title">The work</h2>
+        <h2 class="h2" id="work-title" data-lines>The work</h2>
         <p class="lede">Each campaign bridges one gap between a young person in Tsakane and something they need to grow: shoes, dignity, a mentor, a first look at what is possible.</p>
       </div>
 
       <ul class="index__list">
         <li class="index__item">
-          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-shoes" data-disclose>
+          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-shoes" data-disclose data-peek="shoes">
             <span class="index__name">Asambe Siyofunda</span>
             <span class="index__since">Since 2022</span>
             <span class="index__meaning">Let’s go learn.</span>
@@ -101,14 +176,14 @@
               <dl class="index__with">
                 <dt>With</dt>
                 <dd>Bathu, Shadrack Mbambo Primary School, and the teachers and principals who tell us who needs shoes.</dd>
-                <dd><a class="link" href="work.html#asambe-siyofunda">More about Asambe Siyofunda</a></dd>
+                <dd><a class="link" href="/work.html#asambe-siyofunda">More about Asambe Siyofunda</a></dd>
               </dl>
             </div>
           </div>
         </li>
 
         <li class="index__item">
-          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-bloom" data-disclose>
+          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-bloom" data-disclose data-peek="bloom">
             <span class="index__name">iziMbali Zethu</span>
             <span class="index__since">Since 2026</span>
             <span class="index__meaning">Our flowers.</span>
@@ -120,14 +195,14 @@
               <dl class="index__with">
                 <dt>With</dt>
                 <dd>Individuals, families, schools and businesses who sponsor a Bloom Pack or donate pads.</dd>
-                <dd><a class="link" href="work.html#izimbali-zethu">More about iziMbali Zethu</a></dd>
+                <dd><a class="link" href="/work.html#izimbali-zethu">More about iziMbali Zethu</a></dd>
               </dl>
             </div>
           </div>
         </li>
 
         <li class="index__item">
-          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-boys" data-disclose>
+          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-boys" data-disclose data-peek="boys">
             <span class="index__name">What About The Boys</span>
             <span class="index__since">Since 2022</span>
             <span class="index__meaning">Raising a nation of good men.</span>
@@ -139,14 +214,14 @@
               <dl class="index__with">
                 <dt>With</dt>
                 <dd>Primestars, Ster-Kinekor, Nu Metro, the Gauteng Department of Education, the City of Ekurhuleni, Tsakane Secondary and Tholulwazi Secondary.</dd>
-                <dd><a class="link" href="work.html#what-about-the-boys">More about What About The Boys</a></dd>
+                <dd><a class="link" href="/work.html#what-about-the-boys">More about What About The Boys</a></dd>
               </dl>
             </div>
           </div>
         </li>
 
         <li class="index__item">
-          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-winter" data-disclose>
+          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-winter" data-disclose data-peek="winter">
             <span class="index__name">iKamv’entsha</span>
             <span class="index__since">Since 2022</span>
             <span class="index__meaning">Our winter clothing bank.</span>
@@ -158,14 +233,14 @@
               <dl class="index__with">
                 <dt>With</dt>
                 <dd>The Menzi Children’s Home, the Life Christian Centre, ward councillors and families across Tsakane.</dd>
-                <dd><a class="link" href="work.html#ikamventsha">More about the winter clothing bank</a></dd>
+                <dd><a class="link" href="/work.html#ikamventsha">More about the winter clothing bank</a></dd>
               </dl>
             </div>
           </div>
         </li>
 
         <li class="index__item">
-          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-exposure" data-disclose>
+          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-exposure" data-disclose data-peek="exposure">
             <span class="index__name">Exposure</span>
             <span class="index__since">Since 2022</span>
             <span class="index__meaning">Exposure is empowerment.</span>
@@ -177,14 +252,14 @@
               <dl class="index__with">
                 <dt>With</dt>
                 <dd>Primestars, Ster-Kinekor, MTN and Coca-Cola, and the schools who send their learners.</dd>
-                <dd><a class="link" href="work.html#exposure">More about our exposure work</a></dd>
+                <dd><a class="link" href="/work.html#exposure">More about our exposure work</a></dd>
               </dl>
             </div>
           </div>
         </li>
 
         <li class="index__item">
-          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-talk" data-disclose>
+          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-talk" data-disclose data-peek="talk">
             <span class="index__name">Let’s Talk About It</span>
             <span class="index__since">Since 2026</span>
             <span class="index__meaning">Young people and mental health.</span>
@@ -196,14 +271,14 @@
               <dl class="index__with">
                 <dt>With</dt>
                 <dd>Young people, parents and schools in Tsakane.</dd>
-                <dd><a class="link" href="work.html#lets-talk-about-it">More about Let’s Talk About It</a></dd>
+                <dd><a class="link" href="/work.html#lets-talk-about-it">More about Let’s Talk About It</a></dd>
               </dl>
             </div>
           </div>
         </li>
 
         <li class="index__item">
-          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-garden" data-disclose>
+          <button class="index__btn" type="button" aria-expanded="false" aria-controls="p-garden" data-disclose data-peek="garden">
             <span class="index__name">One home, one garden</span>
             <span class="index__since">Since 2024</span>
             <span class="index__meaning">Food grown at home in Rockville.</span>
@@ -215,12 +290,22 @@
               <dl class="index__with">
                 <dt>With</dt>
                 <dd>The Rockville Community Forum and the households who plant.</dd>
-                <dd><a class="link" href="work.html#one-home-one-garden">More about One home, one garden</a></dd>
+                <dd><a class="link" href="/work.html#one-home-one-garden">More about One home, one garden</a></dd>
               </dl>
             </div>
           </div>
         </li>
       </ul>
+
+      <div class="peek" aria-hidden="true">
+        <div class="peek__layer" data-peek="shoes"><img src="/images/shoes-handover-800.webp" width="800" height="533" alt="" loading="lazy" decoding="async"></div>
+        <div class="peek__layer" data-peek="bloom"><div class="wall wall--pink"><span class="wall__sign">iziMbali Zethu</span><span class="wall__small">Our flowers</span></div></div>
+        <div class="peek__layer" data-peek="boys"><div class="wall wall--white wall--logo"><span class="wall__logo"><img src="/images/logos/watb.webp" alt="" loading="lazy" decoding="async"></span><span class="wall__small">Raising a nation of good men</span></div></div>
+        <div class="peek__layer" data-peek="winter"><div class="wall wall--white"><span class="wall__sign">Winter drive</span><span class="wall__small">Blankets, shoes, socks</span></div></div>
+        <div class="peek__layer" data-peek="exposure"><div class="wall wall--graphite"><span class="wall__sign">First time in a cinema</span></div></div>
+        <div class="peek__layer" data-peek="talk"><div class="wall wall--green"><span class="wall__sign">Let’s talk about it</span></div></div>
+        <div class="peek__layer" data-peek="garden"><img src="/images/garden-dig-800.webp" width="800" height="534" alt="" loading="lazy" decoding="async"></div>
+      </div>
     </div>
   </section>
 
@@ -228,7 +313,7 @@
   <section class="marks section" aria-labelledby="marks-title">
     <div class="wrap marks__layout">
       <div class="marks__head">
-        <h2 class="h2" id="marks-title">Growth marks</h2>
+        <h2 class="h2" id="marks-title" data-lines>Growth marks</h2>
         <p class="lede quiet">On a doorframe at home, the newest mark is always the highest. These are ours, from this year down to the floor where we started.</p>
       </div>
 
@@ -277,12 +362,18 @@
               <p class="mark__text">With the Miss Heart of Ekurhuleni finalists, clothing, food and toiletries for the children of the Tholakele Centre of Hope.</p>
             </div>
           </li>
-          <li class="mark" style="--len:8rem">
+          <li class="mark mark--photo" style="--len:8rem">
             <svg class="mark__pencil" viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 7.1 C 26 7.8, 64 6.5, 118 7.4"/></svg>
             <div>
               <time class="mark__date" datetime="2024-07">Jul 2024</time>
               <p class="mark__text">The Rockville Community Forum launches its home-gardening project. One home, one garden.</p>
             </div>
+            <figure class="snap" data-speed="-12">
+              <div class="snap__paper" style="--rot:2.5deg">
+                <div class="photo__frame"><img src="/images/garden-dig-800.webp" width="800" height="534" alt="Two volunteers digging new garden beds in Rockville." loading="lazy" decoding="async"></div>
+                <figcaption><span>Rockville, July 2024</span><span class="credit">Photo: African Reporter</span></figcaption>
+              </div>
+            </figure>
           </li>
           <li class="mark" style="--len:6rem">
             <svg class="mark__pencil" viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6.9 C 32 7.2, 68 7.6, 118 6.6"/></svg>
@@ -291,12 +382,18 @@
               <p class="mark__text">The iKamv’entsha clothing bank opens at the Faranani Multipurpose Centre for the winter.</p>
             </div>
           </li>
-          <li class="mark" style="--len:7.5rem">
+          <li class="mark mark--photo" style="--len:7.5rem">
             <svg class="mark__pencil" viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 7.5 C 38 6.7, 70 7.3, 118 7"/></svg>
             <div>
               <time class="mark__date" datetime="2024-04">Apr 2024</time>
               <p class="mark__text">100 food parcels for families in Tsakane Extension 22, with the Department of Social Development.</p>
             </div>
+            <figure class="snap" data-speed="-18">
+              <div class="snap__paper" style="--rot:-2deg">
+                <div class="photo__frame"><img src="/images/founder-parcels-401.webp" width="401" height="600" alt="Dr Tshongweni kneeling on the grass, packing food parcels." loading="lazy" decoding="async"></div>
+                <figcaption><span>Tsakane, 2024</span><span class="credit">Photo: African Reporter</span></figcaption>
+              </div>
+            </figure>
           </li>
           <li class="mark" style="--len:5.5rem">
             <svg class="mark__pencil" viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 7 C 30 6.4, 64 7.8, 118 7.1"/></svg>
@@ -312,12 +409,18 @@
               <p class="mark__text">Boys from Tsakane Secondary and Tholulwazi Secondary join the national What About The Boys anti-GBV programme.</p>
             </div>
           </li>
-          <li class="mark" style="--len:9rem">
+          <li class="mark mark--photo" style="--len:9rem">
             <svg class="mark__pencil" viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 7.2 C 28 7.7, 74 6.6, 118 6.9"/></svg>
             <div>
               <time class="mark__date" datetime="2022-06">Jun 2022</time>
               <p class="mark__text">Asambe Siyofunda begins at Shadrack Mbambo Primary: 53 learners identified, the first 40 pairs of school shoes handed over, with Bathu.</p>
             </div>
+            <figure class="snap" data-speed="-10">
+              <div class="snap__paper" style="--rot:1.5deg">
+                <div class="photo__frame"><img src="/images/shoes-handover-800.webp" width="800" height="533" alt="Learners at Shadrack Mbambo Primary holding up their new shoe bags in front of their faces." loading="lazy" decoding="async"></div>
+                <figcaption><span>Shadrack Mbambo Primary</span><span class="credit">Photo: African Reporter</span></figcaption>
+              </div>
+            </figure>
           </li>
           <li class="mark mark--first" style="--len:6.5rem">
             <svg class="mark__pencil" viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 7 C 36 6.6, 70 7.6, 118 7.2"/></svg>
@@ -348,21 +451,18 @@
   <section class="carried section" aria-labelledby="carried-title">
     <div class="wrap">
       <div class="carried__head">
-        <h2 class="h2" id="carried-title">Carried together</h2>
+        <h2 class="h2" id="carried-title" data-lines>Carried together</h2>
         <p class="lede quiet">Nothing here was done alone. These are the brands, schools, homes and departments who have worked alongside us since 2022.</p>
       </div>
-      <div class="carried__groups">
-        <div>
-          <h3>Brands and sponsors</h3>
-          <ul>
-            <li>Bathu</li>
-            <li>Primestars</li>
-            <li>Ster-Kinekor</li>
-            <li>Nu Metro</li>
-            <li>MTN South Africa</li>
-            <li>Coca-Cola</li>
-          </ul>
-        </div>
+      <ul class="logo-wall" aria-label="Brands and sponsors">
+        <li><div class="logo-wall__logo"><span class="logo" role="img" aria-label="Bathu" style="--ar:0.5875;--h:76px;-webkit-mask-image:url(/images/logos/bathu.svg);mask-image:url(/images/logos/bathu.svg)"></span></div><p class="logo-wall__what">The first school shoes and library books for Asambe Siyofunda, 2022</p></li>
+        <li><div class="logo-wall__logo"><span class="logo" role="img" aria-label="Primestars" style="--ar:8.281;--h:28px;-webkit-mask-image:url(/images/logos/primestars.svg);mask-image:url(/images/logos/primestars.svg)"></span></div><p class="logo-wall__what">What About The Boys, Step Up 2 A Start-Up, Rethink Rands and AECI Future Leaders</p></li>
+        <li><div class="logo-wall__logo"><span class="logo" role="img" aria-label="Ster-Kinekor" style="--ar:3.5125;--h:42px;-webkit-mask-image:url(/images/logos/ster-kinekor.svg);mask-image:url(/images/logos/ster-kinekor.svg)"></span></div><p class="logo-wall__what">Cinema days for mentorship, enterprise and money lessons</p></li>
+        <li><div class="logo-wall__logo"><span class="logo" role="img" aria-label="Nu Metro" style="--ar:4.669;--h:37px;-webkit-mask-image:url(/images/logos/nu-metro.svg);mask-image:url(/images/logos/nu-metro.svg)"></span></div><p class="logo-wall__what">What About The Boys sessions, 2023</p></li>
+        <li><div class="logo-wall__logo"><span class="logo" role="img" aria-label="MTN" style="--ar:2.0;--h:56px;-webkit-mask-image:url(/images/logos/mtn.svg);mask-image:url(/images/logos/mtn.svg)"></span></div><p class="logo-wall__what">Rethink Rands, 2025</p></li>
+        <li><div class="logo-wall__logo"><span class="logo" role="img" aria-label="Coca-Cola" style="--ar:3.1875;--h:44px;-webkit-mask-image:url(/images/logos/coca-cola.svg);mask-image:url(/images/logos/coca-cola.svg)"></span></div><p class="logo-wall__what">Rethink Rands, 2025</p></li>
+      </ul>
+      <div class="carried__groups carried__groups--two">
         <div>
           <h3>Government</h3>
           <ul>
@@ -386,29 +486,37 @@
           </ul>
         </div>
       </div>
+      <div class="press-strip">
+        <p>Our work has been covered by</p>
+        <ul>
+          <li><span class="logo" role="img" aria-label="SABC" style="--ar:2.375;--h:50px;-webkit-mask-image:url(/images/logos/sabc.svg);mask-image:url(/images/logos/sabc.svg)"></span></li>
+          <li><span class="logo" role="img" aria-label="African Reporter" style="--ar:3.244;--h:44px;-webkit-mask-image:url(/images/logos/african-reporter.svg);mask-image:url(/images/logos/african-reporter.svg)"></span></li>
+          <li><span class="logo" role="img" aria-label="TimesLIVE" style="--ar:5.1875;--h:35px;-webkit-mask-image:url(/images/logos/timeslive.svg);mask-image:url(/images/logos/timeslive.svg)"></span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
   <!-- Get involved -->
   <section class="involve section on-ochre painted" aria-labelledby="involve-title">
     <div class="wrap">
-      <h2 class="involve__title" id="involve-title">Start where you are, with what you have.</h2>
+      <h2 class="involve__title" id="involve-title" data-lines>Start where you are, with what you have.</h2>
       <p class="involve__cite">Dr Tshongweni on SABC1’s Daily Thetha, 2026</p>
 
       <div class="involve__ways">
-        <a class="involve__way" href="give.html#shoes">
+        <a class="involve__way" href="/give.html#shoes">
           <strong>Give school shoes</strong>
           <span>A new pair for a learner starting the school year in Tsakane.</span>
         </a>
-        <a class="involve__way" href="give.html#bloom">
+        <a class="involve__way" href="/give.html#bloom">
           <strong>Sponsor a Bloom Pack</strong>
           <span>Pads and care essentials, so a girl stays in class.</span>
         </a>
-        <a class="involve__way" href="give.html#partner">
+        <a class="involve__way" href="/give.html#partner">
           <strong>Partner as a brand</strong>
           <span>Bring your product, people or venue, as Bathu and Primestars have.</span>
         </a>
-        <a class="involve__way" href="give.html#refer">
+        <a class="involve__way" href="/give.html#refer">
           <strong>Tell us about a child</strong>
           <span>Know a learner, family or school in need? Let us know.</span>
         </a>
