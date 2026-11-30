@@ -4,7 +4,7 @@ The first website for the Nobomi Foundation, a non-profit in Tsakane, Ekurhuleni
 
 - **Live preview:** https://nobomi-foundation.vercel.app
 - **Research behind it:** [`reports/Nobomi Foundation website research.md`](reports/Nobomi%20Foundation%20website%20research.md), with source notes in `research_notes/`.
-- **Pages:** Home, Our story, The work, Get involved, Privacy notice, and a 404 page.
+- **Pages:** Home, Our story, Our work, Get involved, Privacy notice, and a 404 page.
 
 ## Run it
 
@@ -47,9 +47,27 @@ The site is built for the root of a domain (`base: '/'`), so it works as-is on V
   - Layout shift is 0.001 or less.
   - Images are WebP with `srcset`, and long cache headers come from `vercel.json`.
 
+## Voice: how the site speaks
+
+Every word on the site is written as the foundation speaking for itself. Keep it that way when adding copy.
+
+- **We and our.** The foundation speaks in the first person plural: "we hand over", "our clothing bank". The founder is "our founder" or "Dr Nobomi Tshongweni" (use "Hon. Dr" once per page, at most).
+- **The foundation's own phrases come first.** Its channels already have a voice. Reuse it:
+  - "One child, one family, one school at a time."
+  - "No child walks to school barefoot."
+  - "Together, we'll help our flowers bloom."
+  - "Raising a nation of good men."
+  - "Exposure is empowerment. Access is not charity; access is justice."
+  - "Awareness is where change begins."
+  - "One home, one garden."
+- **No news framing.** Never attribute our words to a newspaper ("speaking to…", "as she puts it", "reported"). The founder's quotes are credited to her by name only. Our own statements are written as statements, not quoted back with a date.
+- **Media is something we thank, not something we quote.** The "In the media" list describes each feature in our words and links to it.
+- **Warm, plain, local.** Short sentences, sentence case, and isiZulu or isiXhosa where we would naturally use it, translated once: Asambe siyofunda, iziMbali Zethu, uk'bambisana, siyabonga.
+- **Facts stay exact.** Numbers, dates and partners come from the foundation's own records. If a figure is uncertain, use the wording the foundation used (for example "under 100 children").
+
 ## Photographs and logos: permission needed before official launch
 
-The photographs come from public press coverage of the foundation and its founder, and each one carries an on-page credit. They show what the site looks like with real imagery. Before the foundation launches officially, it should either get permission from each publisher or swap in its own originals. The originals will also be sharper: most press copies are only 800 px wide.
+The photographs come from public press coverage of the foundation and its founder. Captions are written in the foundation’s own voice, and the sources are credited in one line in the footer of every page. They show what the site looks like with real imagery. Before the foundation launches officially, it should either get permission from each publisher or swap in its own originals. The originals will also be sharper: most press copies are only 800 px wide.
 
 | Image | Used on | Source |
 | --- | --- | --- |
@@ -57,9 +75,9 @@ The photographs come from public press coverage of the foundation and its founde
 | `founder-summit-*` (emerald dress, seated) | Our story hero | Apples Bite, 27 May 2024 |
 | `founder-gown-*`, `founder-senate-*` | Our story gallery | African Reporter, 22 May 2024 |
 | `founder-speaker-*` (red dress) | Our story | Afri-Masterclass speaker announcement, 2026 |
-| `founder-parcels-*` | Home, Our story, The work | African Reporter, 22 May 2024 |
-| `shoes-handover-*` | Home, The work | African Reporter, 22 May 2024 (learners' faces are hidden behind their shoe bags) |
-| `garden-dig-*`, `garden-joy-*` | Home, Our story, The work | African Reporter, 29 Jul 2024 |
+| `founder-parcels-*` | Home, Our story, Our work | African Reporter, 22 May 2024 |
+| `shoes-handover-*` | Home, Our work | African Reporter, 22 May 2024 (learners' faces are hidden behind their shoe bags) |
+| `garden-dig-*`, `garden-joy-*` | Home, Our story, Our work | African Reporter, 29 Jul 2024 |
 | `shoes-*` (still life on a yellow wall) | Home hero, share image | AI-generated stand-in, an object only |
 
 Each partner logo was traced from that partner's own website or Wikimedia into a single-colour SVG in `public/images/logos/`:

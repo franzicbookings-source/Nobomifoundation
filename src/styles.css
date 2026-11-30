@@ -1269,3 +1269,5 @@ html.is-veiled body::before { background: var(--jersey); }
     scroll-behavior: auto !important;
   }
 }
+
+.site-foot__credits { margin-top: 0.5rem; }
