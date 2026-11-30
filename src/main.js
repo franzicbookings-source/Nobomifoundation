@@ -206,7 +206,7 @@ function initForm() {
       return;
     }
     error.textContent = '';
-    const text = `Hello Nobomi Foundation, my name is ${name}. I would like to ${help.toLowerCase()}.${message ? `\n\n${message}` : ''}`;
+    const text = `Hello Nobomi Foundation, my name is ${name}. I would like to ${help}.${message ? `\n\n${message}` : ''}`;
     window.open(`https://wa.me/27714951834?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
   });
 }

@@ -9,7 +9,7 @@
   --wall: #e6ebe3;          /* pale institutional green: the upper half of a school corridor wall */
   --wall-2: #d8e0d5;        /* the same wall in shade */
   --graphite: #232527;      /* pencil lead, body text */
-  --pencil: #62655f;        /* secondary text, ticks */
+  --pencil: #545750;        /* secondary text, ticks */
   --ochre: #d4a95f;         /* marigold wall, sampled from the hero photograph */
   --ochre-deep: #b98c45;
   --jersey: #0e4a38;        /* school-jersey bottle green */
@@ -376,7 +376,7 @@ body.menu-open .site-head { color: var(--chalk); background: transparent; box-sh
 }
 .hero__copy { position: relative; z-index: 1; padding-top: calc(var(--head-h) + 1.5rem); padding-bottom: 1.75rem; }
 .hero__title {
-  font-size: clamp(3.4rem, 15.5vw, 7rem);
+  font-size: clamp(3.4rem, 21vw, 7rem);
   font-weight: 200;
   line-height: 0.86;
   letter-spacing: -0.035em;
@@ -394,7 +394,12 @@ body.menu-open .site-head { color: var(--chalk); background: transparent; box-sh
 }
 .hero__photo { position: relative; }
 .hero__photo picture { height: 100%; }
-.hero__photo img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 46% 100%; }
+.hero__photo img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 46% 100%; }
+
+@media (max-width: 859px) {
+  .hero { display: flex; flex-direction: column; }
+  .hero__photo { order: 2; margin-top: -1px; }
+}
 
 @media (min-width: 860px) {
   .hero { min-height: max(100svh, 38rem); }
@@ -686,6 +691,18 @@ body.menu-open .site-head { color: var(--chalk); background: transparent; box-sh
   .page-hero .grid > .page-hero__lede { grid-column: 6 / 12; }
 }
 .page-hero .grid > * { grid-column: 1 / -1; }
+.page-hero__title .w { font-weight: var(--w, 400); }
+.page-hero--ochre { background: var(--ochre); }
+.page-hero--green { background: var(--jersey); color: var(--chalk); }
+
+/* A short band that points onward at the end of inner pages */
+.onward { display: grid; gap: 1.5rem; }
+@media (min-width: 860px) {
+  .onward { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap); align-items: end; }
+  .onward h2 { grid-column: 1 / 8; }
+  .onward .actions { grid-column: 8 / 13; justify-content: flex-end; }
+}
+.onward h2 { font-size: var(--fs-h2); font-weight: 400; }
 
 /* Two-column reading sections */
 .split { display: grid; gap: 2rem; }
