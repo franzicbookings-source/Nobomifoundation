@@ -18,7 +18,9 @@ The site is built for the root of a domain (`base: '/'`), so it works as-is on V
 
 ## Design
 
-**Concept: growth marks.** Families mark a child's height in pencil on a doorframe. The founder was born "no longer than a ruler", and the foundation's history is told as dated pencil marks, from this year down to the floor.
+**The Nobomi Foundation has no existing website or brand guide, so none of this was supplied by the foundation.** The design below comes from researching other organisations' award-winning sites (ALNF, Ahadi Foundation, charity: water, Malala Fund, Obama Foundation, Ubuntu Pathways, Gift of the Givers and others) and extracting craft moves from them — never copying a layout — then inventing an original concept from facts specific to Nobomi. The full citation trail, site by site, is in [`reports/Nobomi Foundation website research.md`](reports/Nobomi%20Foundation%20website%20research.md) under "Award juries reward clarity, content and one signature idea" and "South African sites"; raw notes are in `research_notes/`.
+
+**Concept: growth marks.** Families mark a child's height in pencil on a doorframe. The founder was born "no longer than a ruler", and the foundation's history is told as dated pencil marks, from this year down to the floor. This idea is original to this build, not taken from any reference site — see "Why the concept fits the evidence" in the research report.
 
 - **Type:**
   - Ojuju is the display and interface face. It's a variable "afro-grotesque" by Nigerian designer Chisaokwu Joboson.
